@@ -13,7 +13,7 @@ While the main goal is the same, the Big Machine will be perceived differently b
 * Allows for discovery of data and for deep linking to underlying data
 * Has a feedback loop to routine healthcare of its use of existing data, of the quality of the data in terms of predictive power including the identification of stale data, of its production of new data and of its discovery of new knowledge 
 
-# from a functional viewpoint
+## from a functional viewpoint
 * Produces a feature mart where existing data stores are exposed, scored and validated by an “honest data broker” who has no stake in the data 
 * Enables data producers to quickly expose their data to other and use the others’ data
 * Has a (metadata, ontology) service with which data providers can expose their data without delay using post-exposure normalization if needed
@@ -21,24 +21,24 @@ While the main goal is the same, the Big Machine will be perceived differently b
 * Reduces the current fragmented data landscape of UHN while enabling and accelerating bottom-up innovations
 * Has a clinical, scientific and perhaps and educational and administrative perspective on the same data
 
-# from a community viewpoint
+## from a community viewpoint
 * Is a FAIRifyer and thus adheres to the FAIR principles (see http://www.nature.com/articles/sdata201618) 
 * Provides tools for easy data ingestion and offers BYOD (bring your own data) services 
 * Is an open-source, open-innovation, vendor-neutral, multi-platform, multi-language, standards-based software project
 * Is inclusive of multiple diseases and can this be used for e.g. cardiology and oncology. 
 
-# from a privacy, governance and regulatory viewpoint
+## from a privacy, governance and regulatory viewpoint
 * Protects the privacy and other legitimate interests of the data subject and data provider
 * Secures and audits access to data using an industry-standard authentication and role-based authorization
 
-# from a design viewpoint
+## from a design viewpoint
 * Is designed and developed under iterative, rapid development by professional software engineers (not “professorware”)
 * Is on the one hand based on extremely strict standards-based, schema-on-write, ontologies-controlled (meta)data CA layer combined with a much more flexible, schema-on-read CP data lake with further, deep content objects and data
 * Makes a choice in terms of implementation so that actual solution can be built while continuously questioning that choice
 * Is implemented in its first iteration using graph databases (e.g. RDF) for the upper layer and Mongo DB for deep layer
 * Is, upon deployment, the whole package of tools, training, platform, services etc.
 
-# from a deployment viewpoint
+## from a deployment viewpoint
 * Can be hosted on premise, in the cloud and in a hybrid environment
 * Can run continuously and unmanned
 * Is distributed across the globe and is no one’s property 
