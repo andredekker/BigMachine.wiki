@@ -1,7 +1,3 @@
-> kljslfkdjlflkj
-> jkljlkjlkjl
-[[my internal link|internal-ref]]
-
 # Overall aim
 The Big Machine's main aim is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
 
@@ -11,7 +7,7 @@ While the main aim is the same, the Big Machine will be perceived differently by
 ## from a strategic viewpoint
 * Publishes, discovers and consumes real-time data from “n-of-all” routine healthcare, from life science and from other relevant sources 
 * Is driven and operated by users where the primary users are healthcare professionals and life scientists
-* Is a medical and a scientific device built to learn and to innovate 
+* Is a medical and a scientific device built to learn and to innovate [more|medical-scientific-device]
 * Enables science to use data for learning
 * Produces knowledge, insights and new data and feeds this back to science to improve learning
 * Allows for discovery of data and for deep linking to underlying data
