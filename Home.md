@@ -1,3 +1,3 @@
 Welcome to the BigMachine wiki!
 
-What is the Big Machine?
+[What is the Big Machine](https://github.com/andredekker/BigMachine/wiki/What-is-the-Big-Machine)
