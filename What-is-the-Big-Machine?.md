@@ -1,6 +1,11 @@
-The Big Machine started as an idea developed at UHN by David Jaffray and others. The Big Machine's main goal is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
+# Goal
+The Big Machine's main goal is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
 
-More specifically the Big Machine is a machine which
+# History and related efforts
+The Big Machine started as an idea developed at UHN by David Jaffray and others. The idea was worked into multiple grants and projects inside UHN. Related efforts outside UHN are the euroCAT project ([link to animation](https://www.youtube.com/watch?v=ZDJFOxpwqEA)) and the Personal Health Train ([link to animation](https://vimeo.com/143245835)[animation](https://vimeo.com/143245835)).
+
+# Perspectives
+While the main goal is the same, the Big Machine perceived differently from different perspectives. More specifically the Big Machine is a machine which
 
 # from a strategic viewpoint
 * Publishes, discovers and consumes real-time data from “n-of-all” routine healthcare, from life science and from other relevant sources 
