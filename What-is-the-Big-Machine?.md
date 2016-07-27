@@ -12,10 +12,10 @@ While the main aim is the same, the Big Machine will be perceived differently by
 * Produces knowledge, insights and new data and feeds this back to science to improve learning
 * Allows for discovery of data and for deep linking to underlying data
 * Has a feedback loop to routine healthcare of its
-** use of existing data
-** data quality in terms of predictive power and the identification of stale data
-** production of new data 
-** discovery of new knowledge 
+    - use of existing data
+    - data quality in terms of predictive power and the identification of stale data
+    - production of new data 
+    - discovery of new knowledge 
 
 ## from a functional viewpoint
 * Produces a feature mart where existing data stores are exposed, scored and validated by an “honest data broker” who has no stake in the data 
