@@ -38,7 +38,7 @@ While the main aim is the same, the Big Machine will be perceived differently by
 * Can be supported with an industry-standard medical device level of service according to ISO 13845 and can be redesigned with relative ease under industry-standard IEC62304 quality management principles
 * Is ready for industrial partner to build services and regulated devices on top of
 
-## from a design viewpoint
+## from a design and development viewpoint
 * Is designed and developed under iterative, rapid development process by a distributed team of professional software engineers (not “professorware”)
 * Uses and "Adopt, Adapt and, as a last resort, Develop" approach to maximally leverage other people's work
 * Is on the one hand based on extremely strict standards-based, schema-on-write, ontologies-controlled (meta)data CA layer and on the other hand a much more flexible, schema-on-read CP data store with further, deep content objects and data
