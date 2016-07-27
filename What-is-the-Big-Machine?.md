@@ -25,18 +25,21 @@ While the main goal is the same, the Big Machine will be perceived differently b
 * Is a FAIRifyer and thus adheres to the FAIR principles (see http://www.nature.com/articles/sdata201618) 
 * Provides tools for easy data ingestion and offers BYOD (bring your own data) services 
 * Is an open-source, open-innovation, vendor-neutral, multi-platform, multi-language, standards-based software project
-* Is inclusive of multiple diseases and can this be used for e.g. cardiology and oncology. 
+* Is inclusive of multiple diseases and can thus be used for e.g. cardiology and oncology. 
 
 ## from a privacy, governance and regulatory viewpoint
 * Protects the privacy and other legitimate interests of the data subject and data provider
 * Secures and audits access to data using an industry-standard authentication and role-based authorization
+* Can be supported with an industry-standard medical device level of service according to ISO 13845 and can be redesigned with relative ease under industry-standard IEC62304 quality management principles
+* Is ready for industrial partner to build services and regulated devices on top of
 
 ## from a design viewpoint
 * Is designed and developed under iterative, rapid development by professional software engineers (not “professorware”)
-* Is on the one hand based on extremely strict standards-based, schema-on-write, ontologies-controlled (meta)data CA layer combined with a much more flexible, schema-on-read CP data lake with further, deep content objects and data
+* Is on the one hand based on extremely strict standards-based, schema-on-write, ontologies-controlled (meta)data CA layer combined with a much more flexible, schema-on-read CP data store with further, deep content objects and data
 * Makes a choice in terms of implementation so that actual solution can be built while continuously questioning that choice
 * Is implemented in its first iteration using graph databases (e.g. RDF) for the upper layer and Mongo DB for deep layer
-* Is, upon deployment, the whole package of tools, training, platform, services etc.
+* Is, upon deployment, the whole package of tools, training, platform, services, etc.
+* Is designed as real-time, direct pull from source with workarounds for situation where this is not (yet) possible
 
 ## from a deployment viewpoint
 * Can be hosted on premise, in the cloud and in a hybrid environment
@@ -44,4 +47,3 @@ While the main goal is the same, the Big Machine will be perceived differently b
 * Is distributed across the globe and is no one’s property 
 * Can be used within UHN and in other institutions globally
 * Is part of the live, production environment of a hospital
-* Can be supported with an industry-standard medical device level of service according to ISO 13845 and can be redesigned with relative ease under industry-standard IEC62304 quality management principles
