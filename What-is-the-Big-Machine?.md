@@ -1,5 +1,6 @@
 > kljslfkdjlflkj
 > jkljlkjlkjl
+[[my internal link|internal-ref]]
 
 # Overall aim
 The Big Machine's main aim is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
