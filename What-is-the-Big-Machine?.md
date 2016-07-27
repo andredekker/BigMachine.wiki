@@ -1,17 +1,21 @@
-# Goal
-The Big Machine's main goal is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
+# Overall aim
+The Big Machine's main aim is to enable the use of Big Data to redesign healthcare into a system which is "built to learn" from the data it produces every day in every healthcare organization. 
 
-# Perspectives
-While the main goal is the same, the Big Machine will be perceived differently by different stakeholders. Below is a description what the Big Machine from different points of view.
+# Specific aims 
+While the main aim is the same, the Big Machine will be perceived differently by different stakeholders. Below is a description what the Big Machine from different points of view.
 
 ## from a strategic viewpoint
 * Publishes, discovers and consumes real-time data from “n-of-all” routine healthcare, from life science and from other relevant sources 
-* Is driven and operated by users where the primary users are healthcare professional and life scientists
+* Is driven and operated by users where the primary users are healthcare professionals and life scientists
 * Is a medical and a scientific device built to learn and to innovate 
 * Enables science to use data for learning
 * Produces knowledge, insights and new data and feeds this back to science to improve learning
 * Allows for discovery of data and for deep linking to underlying data
-* Has a feedback loop to routine healthcare of its use of existing data, of the quality of the data in terms of predictive power including the identification of stale data, of its production of new data and of its discovery of new knowledge 
+* Has a feedback loop to routine healthcare of its
+** use of existing data
+** data quality in terms of predictive power and the identification of stale data
+** production of new data 
+** discovery of new knowledge 
 
 ## from a functional viewpoint
 * Produces a feature mart where existing data stores are exposed, scored and validated by an “honest data broker” who has no stake in the data 
