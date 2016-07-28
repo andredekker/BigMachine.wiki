@@ -1,4 +1,7 @@
-A Lancet Oncology paper () states that the problem of getting high volumes of high quality data > is not really technical, since information technologies increasingly facilitate connection between databases, and statistical methods can handle complex datasets. Rather, the problems are ethical, political, and administrative. 
+A Lancet Oncology paper (http://dx.doi.org/10.1016/S1470-2045(11)70141-3) states that the problem of getting high volumes of high quality data  
+> is not really technical, since information technologies increasingly facilitate connection between databases, and statistical methods can handle complex datasets. Rather, the problems are ethical, political, and administrative. 
+
+In our experience this is true. More specifically the following four barriers are often encountered:
 
 - Administrative barrier (I don't have the resources and time to capture and share data), example arguments
     - My goal is to finish my PhD, I don't have time for this       
