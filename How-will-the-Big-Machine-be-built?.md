@@ -1,0 +1,1 @@
+The design of the Big Machine is still very much work in progress. Current designs considerations are given below. 
