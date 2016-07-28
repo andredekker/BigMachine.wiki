@@ -17,7 +17,8 @@ While the main aim is the same, the Big Machine will be perceived differently by
     - production of new data 
     - discovery of new knowledge 
 * Has a "Think Big, Start Small, Act Now and Scale Fast" mindset
-* Should address all the four barriers associated with sharing data ([[more|Data-Sharing-Barriers]])
+* Should address the administrative, political, ethical and technical barriers associated with sharing data ([[more|Data-Sharing-Barriers]])
+
 ## from a functional viewpoint
 * Produces a feature mart where existing data stores are exposed, scored and validated by an “honest data broker” who has no stake in the data 
 * Enables data producers to quickly expose their data to others and negotiate the use of data of others
