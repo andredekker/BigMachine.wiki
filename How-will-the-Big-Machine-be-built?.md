@@ -1,7 +1,7 @@
 The design of the Big Machine is still very much work in progress. Some current design ideas with pros and cons are given below. 
 
 # Cancer Research Informatics Platform
-_Extracted from a poster by Prateek Dwivedi_
+_Extracted from a poster by Prateek Dwivedi_  
 The Cancer Research Informatics Platform (CRIP) is an initiative of the [[Princess Margaret Clinical Informatics Core|https://github.com/andredekker/BigMachine/wiki/Princess-Margaret-Clinical-Informatics-Core]] 
 
 The goal of the Clinical Informatics Research Platform (CIRP) is to provide a data environment for storage, browsing and retrieval of patient information and associated research data. All of the clinical data is stored in CIRP by default in a protected environment with privacy and security measures in place. 
