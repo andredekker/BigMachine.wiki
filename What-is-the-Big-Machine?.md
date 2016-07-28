@@ -17,7 +17,15 @@ While the main aim is the same, the Big Machine will be perceived differently by
     - production of new data 
     - discovery of new knowledge 
 * Has a "Think Big, Start Small, Act Now and Scale Fast" mindset
-
+* Should address all the four barriers associated with sharing data
+    - Administrative barrier (I don't have the resources and time to capture and share data), example arguments
+        + My goal is to finish my PhD, I don't have time for this
+        + In a busy practice I don't have time to capture the stuff you need
+        + Your data model deviates too much from mine, it will take me ages to convert the data in the format you want it in
+    - Political barrier (I don't want to share the data), example arguments
+        + I am worried what you may find that I am doing something wrong in my department
+        + I spent a lot of time collecting this beautiful dataset, now you are running with it
+        + I have my own research running on this data, I don't want you to compete with me
 ## from a functional viewpoint
 * Produces a feature mart where existing data stores are exposed, scored and validated by an “honest data broker” who has no stake in the data 
 * Enables data producers to quickly expose their data to others and negotiate the use of data of others
