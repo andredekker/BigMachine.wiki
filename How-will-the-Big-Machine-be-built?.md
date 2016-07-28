@@ -8,7 +8,8 @@ The goal of the Clinical Informatics Research Platform (CIRP) is to provide a da
 
 ## Design considerations
 [[https://cloud.githubusercontent.com/assets/2337314/17225644/ccb921e8-54d3-11e6-8ada-d27d9f85b898.png]]
-The current design contemplates three major workflows for the platform as the base functionality:  
+The current design contemplates three major workflows for the platform as the base functionality:
+
 1. Ingesting Data  
 The CIRP will allow for the ingestion of common file types used in research labs: CSV, XML, JSON, VCF, MS Accesss, DICOM and PNG. Each piece of data is associated with a MRN or a Research ID (RID) depending on the role & permission of the researcher. The researcher can also specify if they want this data to be available to all researchers, a subset of researchers, or just themselves. The first time a new type of data is introduced to CIRP, the data model is defined by the user so that CIRP understands what is contained in the file, and how it relates to other data structures that already exist. Then the file is either dropped into a webpage, or into a pre-defined directory on the network, and CIRP will check the contents of the file, and store the data.
 
