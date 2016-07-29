@@ -5,7 +5,7 @@ An ontology can thus be seen as a semantically more precise version of an enterp
 ![Semantic Spectrum](https://cloud.githubusercontent.com/assets/2337314/17255349/da69a926-5586-11e6-8d52-693e494e1b86.png)
 
 # On which ontology will the Big Machine be based?
-First of all there is not one good ontology. Ontologies have a certain domain and so, depending on the question, a certain set of ontologies is suitable to use. There are many biomedical ontologies (500+) and the best place to start search for "good" ones, is the [[Bioportal|]http://bioportal.bioontology.org/)]]. Besides the domain coverage, a crucial consideration is whether or not the ontologies are well constructed and internally consistent, well maintained, broadly used, not too unwieldy and open-access.
+First of all there is not one good ontology. Ontologies have a certain domain and so, depending on the question, a certain set of ontologies is suitable to use. There are many biomedical ontologies (500+) and the best place to start search for "good" ones, is the [Bioportal(http://bioportal.bioontology.org/). Besides the domain coverage, a crucial consideration is whether or not the ontologies are well constructed and internally consistent, well maintained, broadly used, not too unwieldy and open-access.
 
 | Name | Domain | Classes | Properties
 | --- |--- | ---: | ---: |
