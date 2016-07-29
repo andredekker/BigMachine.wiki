@@ -4,7 +4,7 @@ An ontology can thus be seen as a semantically more precise version of an enterp
 
 ![Semantic Spectrum](https://cloud.githubusercontent.com/assets/2337314/17255349/da69a926-5586-11e6-8d52-693e494e1b86.png)
 
-# On which ontology will the Big Machine be based?
+## On which ontology will the Big Machine be based?
 First of all there is not one good ontology. Ontologies have a certain domain and so, depending on the question, a certain set of ontologies is suitable to use. There are many biomedical ontologies (500+) and the best place to start search for "good" ones, is the [Bioportal(http://bioportal.bioontology.org/). Besides the domain coverage, a crucial consideration are whether or not the ontologies are well constructed and internally consistent, well maintained, broadly used, not too unwieldy and open-access.
 
 | Name | Domain | Classes | Properties | Format | Popularity* | License |
@@ -21,10 +21,10 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 | [GO](http://bioportal.bioontology.org/ontologies/GO) | Genes | 1k | 200 | OWL| 100-700 | Free |
 \* Measured by the range of downloads per month on the Bioportal (7/2016), this ignores downloads of the ontology from other places
 
-# Combining and extending the base ontologies
+## Combining and extending the base ontologies
 Selecting a set of base ontologies which underlie the Big Machine ontology service is not sufficient. In many cases, and especially in research, new concepts are defined "on-the-fly" which have not yet been defined in an ontology or of which the definition is not clear, so the Big Machine Ontology service needs to be extensible. Also current ontologies are usually quite well developed in the hierarchy and terminology of concepts (classes) but much less developed in defining the relationships between concepts (properties). Finally, the domains of ontologies may overlap and equivalent classes and properties between ontologies need to be declared for the ontology service to be able to link ontologies.
 
-# Why don't we just use SNOMED-CT as the ontology?
+## Why don't we just use SNOMED-CT as the ontology?
 SNOMED-CT has gotten a lot of traction especially from the (earlier) HL7v3 days and is often considered the de facto reference ontology in clinical care. However from a research perspective, SNOMED-CT is less then ideal. The main drawbacks are
 * It is not free , this hampers scaling of the approach
 * It is too big to handle, in many research computer an ontology of the size of SNOMED-CT cannot be handled
