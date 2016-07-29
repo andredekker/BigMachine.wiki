@@ -9,7 +9,7 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 
 | Name | Domain | Classes | Properties
 | --- |--- | ---: | ---: |
-| UO | Units of measurement | 331 | 0 |
+| [[UO|(http://bioportal.bioontology.org/ontologies/UO)]] | Units of measurement | 331 | 0 |
 | NCIT | Cancer | 10 | 20 |
 | SNOMED | Medicine | 10 | 20 |
 
