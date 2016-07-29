@@ -5,11 +5,10 @@ An ontology can thus be seen as a semantically more precise version of an enterp
 ![Semantic Spectrum](https://cloud.githubusercontent.com/assets/2337314/17255349/da69a926-5586-11e6-8d52-693e494e1b86.png)
 
 ## On which ontology will the Big Machine be based?
-First of all there is not one good ontology. Ontologies have a certain domain and so, depending on the question, a certain set of ontologies is suitable to use. There are many biomedical ontologies (500+) and the best place to start search for "good" ones, is the [Bioportal(http://bioportal.bioontology.org/). Besides the domain coverage, a crucial consideration are whether or not the ontologies are well constructed and internally consistent, well maintained, broadly used, not too unwieldy and open-access.
+First of all there is not one good ontology. Ontologies have a certain domain and so, depending on the question, a certain set of ontologies is suitable to use. There are many biomedical ontologies (500+) and the best place to start search for "good" ones, is the [Bioportal(http://bioportal.bioontology.org/). Besides the domain coverage, a crucial consideration are whether or not the ontologies are well constructed and internally consistent, well maintained, broadly used, not too unwieldy and open-access. Some common ontologies are
 
 | Name | Domain | Classes | Properties | Format | Popularity* | License |
 | --- |--- | ---: | ---: | --- | ---: | --- |
-| [UO](http://bioportal.bioontology.org/ontologies/UO) | Units of measurement | 331 | 0 | RDF | 50-300 | Free |
 | [LOINC](http://bioportal.bioontology.org/ontologies/LOINC) | Laboratory Observations | 175k | 120 | RDF | 1000-4000 | Free |
 | [SNOMED-CT](http://bioportal.bioontology.org/ontologies/SNOMEDCT) | Medicine | 320k | 150 | Flat | 5000-25000 | For-fee  |
 | [RxNorm](http://bioportal.bioontology.org/ontologies/RXNORM) | Drugs | 120k | 50 | RDF | 500-30000 | Free |
@@ -19,6 +18,7 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 | [CTCAE](http://bioportal.bioontology.org/ontologies/CTCAE) | Adverse events in cancer | 4k | 7 | OWL | 100-4000 | Free |
 | [ROO](http://bioportal.bioontology.org/ontologies/ROO) | Radiation Oncology | 1k | 200 | OWL | 20-200 | Free |
 | [GO](http://bioportal.bioontology.org/ontologies/GO) | Genes | 1k | 200 | OWL| 100-700 | Free |
+| [UO](http://bioportal.bioontology.org/ontologies/UO) | Units of measurement | 331 | 0 | RDF | 50-300 | Free |
 \* Measured by the range of downloads per month on the Bioportal (7/2016), this ignores downloads of the ontology from other places
 
 ## Combining and extending the base ontologies
