@@ -30,6 +30,7 @@ SNOMED-CT has gotten a lot of traction especially from the (earlier) HL7v3 days 
 * It is too big to handle, in many research computer an ontology of the size of SNOMED-CT cannot be handled
 * It does not cover all domains which are needed and never will, having one reference ontology is an flawed design approach
 * It is not consistent (e.g. it is impossible to use it for formal reasoning) 
+
 References
 http://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-8-S1-S8
 http://ebooks.iospress.nl/publication/11054
