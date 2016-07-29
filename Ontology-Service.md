@@ -32,6 +32,6 @@ SNOMED-CT has gotten a lot of traction especially from the (earlier) HL7v3 days 
 * It is not consistent (e.g. it is impossible to use it for formal reasoning) 
 
 References
-http://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-8-S1-S8
-http://ebooks.iospress.nl/publication/11054
+* http://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-8-S1-S8
+* http://ebooks.iospress.nl/publication/11054
 
