@@ -19,8 +19,18 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 | [CTCAE](http://bioportal.bioontology.org/ontologies/CTCAE) | Adverse events in cancer | 4k | 7 | OWL | 100-4000 | Free |
 | [ROO](http://bioportal.bioontology.org/ontologies/ROO) | Radiation Oncology | 1k | 200 | OWL | 20-200 | Free |
 | [GO](http://bioportal.bioontology.org/ontologies/GO) | Genes | 1k | 200 | OWL| 100-700 | Free |
-* Measured by the range of downloads per month on the Bioportal (7/2016), this ignores downloads of the ontology from other places
+\* Measured by the range of downloads per month on the Bioportal (7/2016), this ignores downloads of the ontology from other places
 
 # Combining and extending the base ontologies
 Selecting a set of base ontologies which underlie the Big Machine ontology service is not sufficient. In many cases, and especially in research, new concepts are defined "on-the-fly" which have not yet been defined in an ontology or of which the definition is not clear, so the Big Machine Ontology service needs to be extensible. Also current ontologies are usually quite well developed in the hierarchy and terminology of concepts (classes) but much less developed in defining the relationships between concepts (properties). Finally, the domains of ontologies may overlap and equivalent classes and properties between ontologies need to be declared for the ontology service to be able to link ontologies.
+
+# Why don't we just use SNOMED-CT as the ontology?
+SNOMED-CT has gotten a lot of traction especially from the (earlier) HL7v3 days and is often considered the de facto reference ontology in clinical care. However from a research perspective, SNOMED-CT is less then ideal. The main drawbacks are
+* It is not free , this hampers scaling of the approach
+* It is too big to handle, in many research computer an ontology of the size of SNOMED-CT cannot be handled
+* It does not cover all domains which are needed and never will, having one reference ontology is an flawed design approach
+* It is not consistent (e.g. it is impossible to use it for formal reasoning) 
+References
+http://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-8-S1-S8
+http://ebooks.iospress.nl/publication/11054
 
