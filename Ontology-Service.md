@@ -1,6 +1,6 @@
 To achieve semantic interoperability the creation of a ontology service is a prerequisite. Functionally, the ontology service of the Big Machine makes an ontologically well defined set of metadata available to data providers and data users. The ontology provides an unambiguous way to define the meaning of concepts captured in the data. Also it defines the meaning of relationships between concepts and the context in they should be viewed, if these are available. 
 
-An ontology can thus be seen as a semantically more precise version of an enterprise (meta)datamodel, a data dictionary or a terminology (see picture below, [source|(http://www.mkbergman.com/374/an-intrepid-guide-to-ontologies/)).
+An ontology can thus be seen as a semantically more precise version of an enterprise (meta)datamodel, a data dictionary or a terminology (see picture below, [source](http://www.mkbergman.com/374/an-intrepid-guide-to-ontologies/)).
 
 ![Semantic Spectrum](https://cloud.githubusercontent.com/assets/2337314/17255349/da69a926-5586-11e6-8d52-693e494e1b86.png)
 
@@ -9,7 +9,7 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 
 | Name | Domain | Classes | Properties
 | --- |--- | ---: | ---: |
-| [UO]|(http://bioportal.bioontology.org/ontologies/UO) | Units of measurement | 331 | 0 |
+| [UO](http://bioportal.bioontology.org/ontologies/UO) | Units of measurement | 331 | 0 |
 | NCIT | Cancer | 10 | 20 |
 | SNOMED | Medicine | 10 | 20 |
 
