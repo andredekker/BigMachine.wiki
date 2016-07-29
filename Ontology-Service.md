@@ -2,4 +2,4 @@ To achieve semantic interoperability the creation of a ontology service is a pre
 
 The ontology service can be seen as a semantically more precise version of an enterprise (meta)datamodel, data dictionary or terminology.
 
-picture from [link|http://www.mkbergman.com/374/an-intrepid-guide-to-ontologies/]
+picture from [link|(http://www.mkbergman.com/374/an-intrepid-guide-to-ontologies/)]
