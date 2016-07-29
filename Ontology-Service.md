@@ -11,14 +11,8 @@ First of all there is not one good ontology. Ontologies have a certain domain an
 # Combining and extending the base ontologies
 Selecting a set of base ontologies which underlie the Big Machine ontology service is not sufficient. In many cases, and especially in research, new concepts are defined "on-the-fly" which have not yet been defined in an ontology or of which the definition is not clear, so the Big Machine Ontology service needs to be extensible. Also current ontologies are usually quite well developed in the hierarchy and terminology of concepts (classes) but much less developed in defining the relationships between concepts (properties). Finally, the domains of ontologies may overlap and equivalent classes and properties between ontologies need to be declared for the ontology service to be able to link ontologies.
 
-
-{|
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
