@@ -1,4 +1,4 @@
-The Big Machine has multiple data sources, originating from clinical routine, from research and perhaps administration. The Big Machine does not control these sources; departments and individuals will continue to choose the best-of-breed solution which works for them. However the Big Machine needs access to these sources so that at least metadata and statistical data, and perhaps patient-level data are available. There are a couple of ways to achieve this. 
+The Big Machine has multiple data sources, originating from clinical routine, from research and perhaps administration. The Big Machine does not control these sources; departments and individuals will continue to choose the best-of-breed solution which works for them. However the Big Machine needs access to these sources so that at least metadata and statistical data, and perhaps patient-level data, are available. There are a couple of ways to achieve this. 
 
 # Different ways to get data to the Big Machine
 
