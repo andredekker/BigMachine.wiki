@@ -19,8 +19,10 @@ If and when the Big Machine needs a certain dataset, it is requested from the so
 | :--- | :--- | :--- | :--- | :--- |
 | No coding needed at source | - | -- | ++ | ++ |
 | No performance risk at source | + | ++ | - | -- |
+| Force medical grade engineering to reduce risk | - | -- | + | ++ |
 | No need to keep data diary at Big Machine | ++ | -- | ++ | ++ |
 | Always the latest data | -- | + | -- | ++ |
 | Known when a source is down | ++ | - | ++ | -- |
+| Known when a source is stale | + | ++ | + | -- |
 | No duplication of data (incl. perceived loss of control) | -- | -- | -- | ++ |
-
+| Need to engage mode 1 for rapid learning healthcare  | -- | - | + | ++ |
