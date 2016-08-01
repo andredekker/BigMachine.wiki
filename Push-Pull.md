@@ -15,9 +15,10 @@ Every day, week etc. the Big Machine requests from each source the complete data
 If and when the Big Machine needs a certain dataset, it is requested from the source.
 
 # Pros and cons
-| Pros |
-| :--- |
-| Always the latest data |
-| Possibly to identify that a source is down |
-| No duplication or perceived loss of control of data |
+| Pros | Time-based push | Event-based push | Time-based pull | Demand-based pull |
+| :--- | :--- | :--- | :--- | :--- |
+| No coding needed at source | ++ | ++ | ++ |
+| Always the latest data | ++ | ++ | ++ |
+| Possibly to identify that a source is down | ++ | ++ | ++ |
+| No duplication or perceived loss of control of data | ++ | ++ | ++ |
 
