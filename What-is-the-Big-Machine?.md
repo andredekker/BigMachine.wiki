@@ -46,7 +46,7 @@ While the main aim is the same, the Big Machine will be perceived differently by
 * Makes a choice in terms of implementation so that actual solution can be built while continuously questioning that choice
 * Is implemented in its first iteration using graph databases (e.g. RDF) for the upper layer and Mongo DB for deep layer
 * Is, upon deployment, the whole package of tools, training, platform, services, etc.
-* Is designed as real-time, direct pull from source with workarounds for situation where this is not (yet) possible([[more|Push-Pull]])
+* Is designed as real-time, direct pull from source with workarounds for situation where this is not (yet) possible ([[more|Push-Pull]])
 
 ## from a deployment viewpoint
 * Can be hosted on premise, in the cloud and in a hybrid environment
