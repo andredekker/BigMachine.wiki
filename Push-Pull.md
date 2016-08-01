@@ -6,11 +6,18 @@ The Big Machine has multiple data sources, originating from clinical routine, fr
 Every day, week etc. the complete dataset (or the new data elements) are pushed from the production system towards a research infrastructure from which the stock of (meta)data is available to the Big Machine.
 
 ## Event-based push to the factory
-Same as above, but every time a change in the database is made (or based on another trigger) data is sent to the research.
+Same as above, but every time a change in the database is made (or based on another trigger) data is sent to the data stock in the factory.
 
 ## Time based pull to the factory
-Every day, week etc. the Big Machine requests from each source the complete dataset (or the changed data elements
+Every day, week etc. the Big Machine requests from each source the complete dataset (or the changed data elements) 
 
 ## Demand based pull to the factory
 If and when the Big Machine needs a certain dataset, it is requested from the source.
+
+# Pros and cons
+| Pros |
+| --- |
+| Always the latest data |
+| Possibly to identify that a source is down |
+| No duplication or perceived loss of control of data |
 
