@@ -16,7 +16,7 @@ If and when the Big Machine needs a certain dataset, it is requested from the so
 
 # Pros and cons
 | Pros |
-| --- |
+| :--- |
 | Always the latest data |
 | Possibly to identify that a source is down |
 | No duplication or perceived loss of control of data |
