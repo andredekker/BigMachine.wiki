@@ -14,6 +14,7 @@ The Big Machine should be
 3. Demonstrable - Showable  
 
 ## Picture
+[[https://cloud.githubusercontent.com/assets/2337314/17490256/f3927432-5d6f-11e6-9edc-950d92f446a3.jpg]]
 
 # Feeder projects
 ## Cancer Research Informatics Platform
