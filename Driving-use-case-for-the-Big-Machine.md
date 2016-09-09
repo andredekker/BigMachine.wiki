@@ -1,4 +1,4 @@
-The driving use case is Cardio-Oncology for which we need to integrate data from at Cardiology and Oncology. 
+The driving scientific use case is Cardio-Oncology for which we need to integrate data from at Cardiology and Oncology. This use case was chosen as it forces data from both departments to be available for research.
 
 ## Interplay between cardiology and (radiation) oncology in lung cancer patients
 Cardio-oncology is the discipline that focuses on the intersection of cardiovascular disease and cancer. With the prognosis for many cancers improving, we are seeing an appropriate sharpening of focus on the cardiovascular risks of patients, which are treated for thoracic cancers, as well as a growing recognition of the impact this competing morbidity has on both short and long-term health outcomes. 
