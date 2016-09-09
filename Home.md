@@ -6,7 +6,7 @@ Welcome to the BigMachine wiki!
 
 [[How will the Big Machine be built?|How-will-the-Big-Machine-be-built?]]
 
-[[What will be the driving use case for the Big Machine - how do we srtart small buet relevant?|]]
+[[What will be the driving use case for the Big Machine - how do we start small but with something meaningful?|Driving-use-case-for-the-Big-Machine]]
 
 
 Loose thoughts that still need write up
