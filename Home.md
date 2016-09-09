@@ -6,6 +6,6 @@ Welcome to the BigMachine wiki!
 
 [[How will the Big Machine be built?|How-will-the-Big-Machine-be-built?]]
 
-[[What are the steps to some to a Big Machine|]]
+[[What are the steps/milestones to come to a Big Machine?|Milestones-for-the-Big-Machine]]
 
 [[What will be the driving use case for the Big Machine - how do we start small but with something meaningful?|Driving-use-case-for-the-Big-Machine]]
