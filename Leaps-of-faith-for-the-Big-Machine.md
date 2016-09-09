@@ -7,5 +7,4 @@ The leaps of faith are
 - That it is technically possible to extract (meta)data from the sources
 - That sources are relatively stable and/or that the extraction process can be maintained with limited resources
 - That the data of sources are of interest to others
-- 
  
