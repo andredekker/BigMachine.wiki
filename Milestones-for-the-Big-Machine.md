@@ -7,12 +7,12 @@ What will we do?
 
 What will we learn?
 * Administrative / Political barrier: Can we get at least some people at cardiology, oncology and IT to support the Big Machine?
-* Ethical / Technical barrier: Can we achieve a central location where tokens (pseudonyms) of patients are accessible to secondary users.
+* Ethical / Technical barrier: Can we achieve a central location where tokens (pseudonyms) of patients are accessible to secondary users?
 * Feasibility: Is there overlap between Cardiology and Oncology?
 
 Link to epic: [https://github.com/andredekker/BigMachine/issues/2]
 
 ## Future Milestones
-Master Patient Index
-Provenance 
-Crawler
+* Master Patient Index
+* Provenance 
+* Crawler
