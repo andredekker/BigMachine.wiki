@@ -6,6 +6,8 @@ Welcome to the BigMachine wiki!
 
 [[How will the Big Machine be built?|How-will-the-Big-Machine-be-built?]]
 
+[[What will be the driving use case for the Big Machine - how do we srtart small buet relevant?|]]
+
+
 Loose thoughts that still need write up
 * Start small, force people to put the MRNs of their dataset in the Big Machine, MPI issue, provenance of dataset important to be defined, test crawler
-* Start smallish, learn a model how hearth failure / cardiac comorbidity affects outcome (dyspnea/radiation pneumonitis) after lung cancer radiotherapy, forcing the two PMCCs to work together, linking cardiac and cancer informatics
